@@ -2,20 +2,20 @@
 class ChiliPiperCli < Formula
   desc "Command-line client for the Chili Piper Edge API"
   homepage "https://github.com/Chili-Piper/homebrew-tap"
-  version "1.1553.2"
+  version "1.1554.0"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/Chili-Piper/homebrew-tap/releases/download/v1.1553.2/chili-piper-cli.macos-arm64"
-      sha256 "3c768d68364529bd54c429b58b57239f65185f4f26cf9f860e2d979db1e52b04"
+      url "https://github.com/Chili-Piper/homebrew-tap/releases/download/v1.1554.0/chili-piper-cli.macos-arm64"
+      sha256 "53a189bb9324499aa978ac41f3dd44da150a7e3c38f3c66b65fe068d9b9d746c"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Chili-Piper/homebrew-tap/releases/download/v1.1553.2/chili-piper-cli.linux-x86_64"
-      sha256 "684f03c74becd2be3b270d96685468bc320c1034fb30f505f9eb5bf12a1867da"
+      url "https://github.com/Chili-Piper/homebrew-tap/releases/download/v1.1554.0/chili-piper-cli.linux-x86_64"
+      sha256 "492dc3949b41ae0c53a83428dc9f878c35c37304872b32aa98651e7da7b95fc2"
     end
   end
 
