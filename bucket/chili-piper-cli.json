@@ -1,5 +1,5 @@
 {
-  "version": "1.1657.0",
+  "version": "1.1665.0",
   "description": "Command-line client for the Chili Piper Edge API",
   "homepage": "https://github.com/Chili-Piper/homebrew-tap",
   "license": {
@@ -8,8 +8,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Chili-Piper/homebrew-tap/releases/download/v1.1657.0/chili-piper-cli.windows-x86_64.exe#/chili-piper-cli.exe",
-      "hash": "70f217fba531168b3fb4be2e85774ec90aa2fdfcd460d3b4e821913acbbb34c6"
+      "url": "https://github.com/Chili-Piper/homebrew-tap/releases/download/v1.1665.0/chili-piper-cli.windows-x86_64.exe#/chili-piper-cli.exe",
+      "hash": "989af02a91a045a04869829eeff3d4c47cc6f8b65e0e7ce1d2c25de056e5bfd4"
     }
   },
   "bin": "chili-piper-cli.exe",
